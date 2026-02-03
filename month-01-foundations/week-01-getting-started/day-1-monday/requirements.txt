@@ -1,0 +1,2 @@
+﻿# No external dependencies needed for Day 1
+# Pure Python implementation
